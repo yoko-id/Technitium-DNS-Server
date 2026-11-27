@@ -13,7 +13,14 @@
 0.0.0.0 api.impact.com
 0.0.0.0 imasdk.googleapis.com
 0.0.0.0 api.tiktokv.com
-
+0.0.0.0 api.mkt.corel.com
+0.0.0.0 iws.corel.com
+0.0.0.0 apps.corel.com
+0.0.0.0 mc.corel.com
+0.0.0.0 ipm.corel.com
+0.0.0.0 www.corelstore.com
+0.0.0.0 cloud.coreldraw.app
+0.0.0.0 ipp.corel.com
 
 
 
